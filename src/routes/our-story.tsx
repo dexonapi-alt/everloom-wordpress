@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import towels from "@/assets/everloom-towels.png.asset.json";
+import towels from "@/assets/images/everloom_towels_1795862981377.jpg";
 import { pageMeta } from "@/data/site";
 
 export const Route = createFileRoute("/our-story")({
@@ -11,7 +11,7 @@ function Story() {
   return (
     <main>
       <section className="mx-auto max-w-3xl px-5 py-20 text-center"><p className="eyebrow">Our Story</p><h1 className="mt-3 text-5xl md:text-6xl">Fewer things, chosen with care</h1></section>
-      <img src={towels.url} alt="Stack of ivory organic cotton towels on marble in soft sunlight" className="mx-auto aspect-[3/2] w-full max-w-6xl object-cover" />
+      <img src={towels} alt="Stack of ivory organic cotton towels on marble in soft sunlight" className="mx-auto aspect-[3/2] w-full max-w-6xl object-cover" />
       <article className="mx-auto max-w-2xl space-y-10 px-5 py-20 leading-relaxed">
         <section><h2 className="text-3xl">Why we started</h2><p className="mt-3">EVERLOOM began with a simple frustration: the everyday things in our homes — towels, sheets, cloths — were often made to be replaced rather than kept. We wanted a small, edited range of essentials that feel good to use and are worth looking after.</p></section>
         <section><h2 className="text-3xl">Natural materials first</h2><p className="mt-3">We work mainly with bamboo and organic cotton. Each has its own character: bamboo lyocell is smooth and cool, solid bamboo is light and hard-wearing, and organic cotton is soft, absorbent and familiar.</p></section>

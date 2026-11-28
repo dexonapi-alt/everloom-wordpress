@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import bedroom from "@/assets/everloom-bedroom.png.asset.json";
-import towels from "@/assets/everloom-towels.png.asset.json";
+import bedroom from "@/assets/images/everloom_bedroom_1795862980675.jpg";
+import towels from "@/assets/images/everloom_towels_1795862981377.jpg";
 import { ProductCard } from "@/components/site/ProductCard";
 import { Newsletter } from "@/components/site/Newsletter";
 import { articles } from "@/data/articles";
@@ -23,7 +23,7 @@ function Index() {
   return (
     <main>
       <section className="relative">
-        <img src={bedroom.url} alt="Sunlit bedroom with sage bedding, a cream throw and natural wood furniture" fetchPriority="high" className="h-[78vh] min-h-[520px] w-full object-cover" />
+        <img src={bedroom} alt="Sunlit bedroom with sage bedding, a cream throw and natural wood furniture" fetchPriority="high" className="h-[78vh] min-h-[520px] w-full object-cover" />
         <div className="absolute inset-0 bg-linear-to-r from-foreground/55 via-foreground/20 to-transparent" />
         <div className="absolute inset-0 mx-auto flex max-w-7xl items-center px-5 md:px-8">
           <div className="fade-up max-w-lg text-primary-foreground">
@@ -47,7 +47,7 @@ function Index() {
       </section>
 
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-24 md:grid-cols-2 md:px-8">
-        <img src={towels.url} alt="Ivory organic cotton towels stacked on marble beside a bar of soap" loading="lazy" className="aspect-[3/2] w-full object-cover" />
+        <img src={towels} alt="Ivory organic cotton towels stacked on marble beside a bar of soap" loading="lazy" className="aspect-[3/2] w-full object-cover" />
         <div>
           <p className="eyebrow">Natural materials</p>
           <h2 className="mt-3 text-4xl md:text-5xl">Soft by nature, made to last</h2>

@@ -18,7 +18,7 @@ export function Header() {
   return (
     <>
       <div className="bg-primary px-4 py-2 text-center text-[0.72rem] tracking-[0.14em] uppercase text-primary-foreground">
-        Natural materials, thoughtfully chosen · Portfolio demo store
+        Natural materials, thoughtfully chosen
       </div>
       <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-sm">
         <div className="mx-auto grid h-16 max-w-7xl grid-cols-[1fr_auto_1fr] items-center px-5 md:px-8">

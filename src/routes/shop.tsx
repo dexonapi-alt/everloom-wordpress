@@ -29,7 +29,7 @@ function Shop() {
       {search.q && <p className="mt-2 text-sm">Results for “{search.q}” · <Link to="/shop" className="underline">Clear</Link></p>}
       <div className="mt-10 flex flex-col gap-4 border-y border-border py-4 md:flex-row md:items-center md:justify-between">
         <nav aria-label="Categories" className="flex flex-wrap gap-2">
-          <Link to="/shop" search={(p) => ({ ...p, category: undefined })} className={`border px-3 py-1.5 text-sm ${!active ? "border-primary bg-primary text-primary-foreground" : "border-border"}`}>All</Link>
+          <Link to="/shop" search={({ category: _, ...p }) => p} className={`border px-3 py-1.5 text-sm ${!active ? "border-primary bg-primary text-primary-foreground" : "border-border"}`}>All</Link>
           {categories.map((c) => (
             <Link key={c.slug} to="/shop" search={(p) => ({ ...p, category: c.slug })} className={`border px-3 py-1.5 text-sm ${active?.slug === c.slug ? "border-primary bg-primary text-primary-foreground" : "border-border"}`}>{c.name}</Link>
           ))}
